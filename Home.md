@@ -1,9 +1,8 @@
-= About =
+# Hotbit
 
-    * charge-self-consistent density-functional tight-binding code (SCC-DFTB)
-    * Python interface with atomic simulation environment [https://wiki.fysik.dtu.dk/ase/ atomic simulation environment (ase)] 
+Hotbit is a charge-self-consistent density-functional tight-binding code (SCC-DFTB), and a native calculator for pythons atomic simulation environment [ase](https://wiki.fysik.dtu.dk/ase/)
 
-= Contents =
+## Contents
 
  1. [wiki:About About hotbit]
  2. [wiki:Installation Download and installation]
