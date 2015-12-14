@@ -1,4 +1,4 @@
-# Features 
+## Features of hotbit
 
 * Self-consistent and non-self-consistent DFTB energies and forces
 * Normal periodic calculations with **k**-point sampling
@@ -11,7 +11,7 @@
   - Various bonding analysis tools
 * Linear response (LR-TD-DFTB)
    
-# Hotbit shell guide
+## Hotbit shell guide
 
 * Hotbit shell guide provides documentation, source code listing, and examples within the command shell. The shell guide is the reason why this wiki contains little info and examples.
 ```bash
@@ -40,7 +40,7 @@
   - the instance of class `Repulsion` has an alias `calc.rep`, according to the [map here](https://github.com/pekkosk/hotbit/wiki/Code-development). The same applies for all other classes as well.
      
 
-# Calculator 
+## Calculator 
 
 * For help on calculator parameters, use the `hotbit` shell guide:
 ```python
