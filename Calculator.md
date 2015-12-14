@@ -1,28 +1,25 @@
-= Features =
+# Features 
 
- * Self-consistent and non-self-consistent DFTB energies and forces
- * Normal periodic calculations with '''k'''-point sampling
- * Generalized periodicities using revised Bloch's theorem
-   * material distortions
-   * reduced computational costs in surface and edge simulations
- * Electronic structure analysis
-   * Mulliken charge analysis (total or decomposed charges)
-   * Jellium analysis (superatomic orbitals)
-   * Various bonding analysis tools
- * Linear response (LR-TD-DFTB)
+* Self-consistent and non-self-consistent DFTB energies and forces
+* Normal periodic calculations with **k**-point sampling
+* Generalized periodicities using revised Bloch's theorem
+  - material distortions
+  - reduced computational costs in surface and edge simulations
+* Electronic structure analysis
+  - Mulliken charge analysis (total or decomposed charges)
+  - Jellium analysis (superatomic orbitals)
+  - Various bonding analysis tools
+* Linear response (LR-TD-DFTB)
    
-= Hotbit shell guide =
+# Hotbit shell guide
 
- * Hotbit shell guide provides documentation, source code listing, and examples within the command shell. The shell guide is the reason why this wiki contains little info and examples.
-{{{ 
-#!sh
+* Hotbit shell guide provides documentation, source code listing, and examples within the command shell. The shell guide is the reason why this wiki contains little info and examples.
+```bash
 #info on using the guide
 ~>hotbit 
-}}}
-
- * Few examples on usage:
-{{{ 
-#!sh
+```
+* Few examples on usage:
+```bash
 # help
 ~>hotbit -h
 # list classes within hotbit
@@ -37,24 +34,23 @@
 ~>hotbit -e
 # copy example to present directory
 ~>hotbit -e AuAu_parametrization
-}}}
- * In the guide:
-   * {{{calc}}} is an alias for {{{Hotbit}}} (as above)
-   * the instance of class {{{Repulsion}}} has an alias {{{calc.rep}}}, according to the map of [wiki:Development code structure]. The same applies for all other classes as well.
+```
+* In the guide:
+  - `calc` is an alias for `hotbit` (as above)
+  - the instance of class `Repulsion` has an alias `calc.rep`, according to the [map here](https://github.com/pekkosk/hotbit/wiki/Code-development). The same applies for all other classes as well.
      
 
-= Calculator =
+# Calculator 
 
- * For help on calculator parameters, use the {{{hotbit}}} shell guide:
-{{{
-#!python
+* For help on calculator parameters, use the `hotbit` shell guide:
+```python
 ~>hotbit Hotbit
-}}}
- * Units as viewed from outside are eV and Ångström, since {{{hotbit}}} is an ASE calculator.
- * Units used inside the calculator are atomic units (Hartree and Bohr).
- * For memory estimate, run script with 
-{{{
+```
+* Units as viewed from outside are eV and Ångström, since `hotbit` is an ASE calculator.
+* Units used inside the calculator are atomic units (Hartree and Bohr).
+* For memory estimate, run script with 
+```bash
 python scripy.py --dry-run
-}}}
+```
 
 
