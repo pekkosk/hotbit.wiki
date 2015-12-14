@@ -15,7 +15,6 @@
   - for plotting
 
 ## Using git 
-# UNDER CONSTRUCTION
 
 For svn checkout (different options):
 ```bash
