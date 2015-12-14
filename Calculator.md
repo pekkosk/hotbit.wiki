@@ -50,7 +50,7 @@
 * Units used inside the calculator are atomic units (Hartree and Bohr).
 * For memory estimate, run script with 
 ```bash
-python scripy.py --dry-run
+~>python scripy.py --dry-run
 ```
 
 
