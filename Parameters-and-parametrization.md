@@ -1,24 +1,24 @@
-= Parameters =
+# Parameters 
  
- * Hotbit does not, yet, contain many parametrizations
- * Some DFTB parametrizations are available at [http://www.dftb.org]. These tables are compatible with Hotbit, but a seperate license agreement with the maintainers of these tables is required in order to use them.
- * Some first-trial -parametrizations exist (in folder {{{$HOTBIT_PARAMETERS\inofficial}}})
-   * '''Do not''' use these for publication-quality data
- * Parametrizations used in the publication EPJD 67, 38(2013): attachment:params.zip
- * In general,
-   * there are ''no unique parametrizations''
-   * never construct, use and publish results with parametrizations, ''unless you know what you are doing''
-   * if you construct new parametrizations, please deliver them to hotbit and general use
+* Hotbit does not, yet, contain many parametrizations
+* Some DFTB parametrizations are available at [http://www.dftb.org]. These tables are compatible with Hotbit, but a seperate license agreement with the maintainers of these tables is required in order to use them.
+* Some first-trial -parametrizations exist (in folder {{{$HOTBIT_PARAMETERS\inofficial}}})
+  - '''Do not''' use these for publication-quality data
+* Parametrizations used in the publication EPJD 67, 38(2013): attachment:params.zip
+* In general,
+  - there are ''no unique parametrizations''
+  - never construct, use and publish results with parametrizations, ''unless you know what you are doing''
+  - if you construct new parametrizations, please deliver them to hotbit and general use
    
 
-= Fitting process =
+# Fitting process 
 
- * Units:
-   1. ''Bohr and Hartree'' in atom calculatios (ASE interface not needed)
-   2. ''Bohr and Hartree'' in Slater-Koster table compilation (ASE interface not needed)
-   3. ''eV and Ångström'' in repulsion fitting (ASE interface is needed)
- * Couple of examples of fitting come with the code (try shell guide; {{{hotbit -e}}}).
- * Schematic of the fitting process:
+* Units:
+  1. *Bohr and Hartree* in atom calculations (ASE interface not even needed)
+  2. *Bohr and Hartree* in Slater-Koster table compilation (ASE interface not even needed)
+  3. *eV and Ångström* in repulsion fitting (ASE interface is needed)
+* Couple of examples of fitting come with the code (try shell guide; 'hotbit -e').
+* Schematic of the fitting process:
 
 [[Image(parametrization.png,50%)]]
 
