@@ -2,12 +2,11 @@
  
 * Hotbit does not, yet, contain many parametrizations
 * Some DFTB parametrizations are available at [http://www.dftb.org]. These tables are compatible with Hotbit, but a seperate license agreement with the maintainers of these tables is required in order to use them.
-* Some first-trial -parametrizations exist (in folder {{{$HOTBIT_PARAMETERS\inofficial}}})
-  - '''Do not''' use these for publication-quality data
-* Parametrizations used in the publication EPJD 67, 38(2013): attachment:params.zip
+* Some first-trial -parametrizations exist (in folder `$HOTBIT_PARAMETERS\inofficial`)
+  - **Do not** use these for publication-quality data
 * In general,
-  - there are ''no unique parametrizations''
-  - never construct, use and publish results with parametrizations, ''unless you know what you are doing''
+  - there are *no unique parametrizations*
+  - never construct, use and publish results with parametrizations, *unless you know what you are doing*
   - if you construct new parametrizations, please deliver them to hotbit and general use
    
 
@@ -20,70 +19,70 @@
 * Couple of examples of fitting come with the code (try shell guide; `hotbit -e`).
 * Schematic of the fitting process:
 
-[[Image(parametrization.png,50%)]]
+[](https://github.com/pekkosk/hotbit/blob/master/hotbit/doc/parametrization.png)
 
-= 1. Calculate free atom with DFT =
-  * To get '''free-atom on-site energies''' for valence electrons
-  * LDA (Perder-Wang 92) calculation for atom without additional confinements
-  * Used to make the {{{.elm}}} file.
+## 1. Calculate free atom with DFT 
+* To get **free-atom on-site energies** for valence electrons
+* LDA (Perder-Wang 92) calculation for atom without additional confinements
+* Used to make the `.elm` file.
 
-{{{
-#!python
 
-from hotbit.parametrization.atom import KSAllElectron
-from hotbit.parametrization.util import IP_EA
-from time import asctime
+    #!python
 
-"""
-Create the element file for C
-- contains the single-particle energy levels
-- Hubbard parameter U
-- FWHM-value (calculated from U)
-- possibly comments about the parametrization
-"""
+    from hotbit.parametrization.atom import KSAllElectron
+    from hotbit.parametrization.util import IP_EA
+    from time import asctime
 
-# element to parametrize
-element    = 'C'
-# lowest orbital that can accept electrons
-add_orb    = '2p'
-# sometimes adding full electron causes the convergence problems,
-# so add a fraction of an electron and interpolate
-add        =  0.67
-# highest occupied orbital
-remove_orb = '2p'
-# how many electrons to remove
-remove     =  1
+    """ 
+    Create the element file for C
+    - contains the single-particle energy levels
+    - Hubbard parameter U
+    - FWHM-value (calculated from U)
+    - possibly comments about the parametrization
+    """
 
-# solve the atom with charges add, 0 and remove,
-# and calculate ionization potential and electron affinity
-IP, EA, atom = IP_EA(element, remove_orb, add_orb, remove, add)
+    # element to parametrize
+    element    = 'C'
+    # lowest orbital that can accept electrons
+    add_orb    = '2p'
+    # sometimes adding full electron causes the convergence problems,
+    # so add a fraction of an electron and interpolate
+    add        =  0.67
+    # highest occupied orbital
+    remove_orb = '2p'
+    # how many electrons to remove
+    remove     =  1
 
-# the Hubbard parameter is then
-U = IP-EA
+    # solve the atom with charges add, 0 and remove,
+    # and calculate ionization potential and electron affinity
+    IP, EA, atom = IP_EA(element, remove_orb, add_orb, remove, add)
 
-# save the results into an element file
-f = open("C.elm",'w')
-print >> f, "symbol=%s" % element
-print >> f, "comment="
-print >> f, asctime()
-print >> f, "Energy levels from DFT"
-# an empty line after the comments
-print >> f, ""
-for va in atom.get_valence_energies():
-    print >> f, "epsilon_%s= %0.6f" % va
-print >> f, "U= %0.6f" % U
-print >> f, "FWHM= %0.6f" % (1.32856/U)
-f.close()
+    # the Hubbard parameter is then
+    U = IP-EA
 
-# save the radial parts of the wave functions
-atom.write_unl("C.elm")
-}}}
+    # save the results into an element file
+    f = open("C.elm",'w')
+    print >> f, "symbol=%s" % element
+    print >> f, "comment="
+    print >> f, asctime()
+    print >> f, "Energy levels from DFT"
+    # an empty line after the comments
+    print >> f, ""
+    for va in atom.get_valence_energies():
+        print >> f, "epsilon_%s= %0.6f" % va
+    print >> f, "U= %0.6f" % U
+    print >> f, "FWHM= %0.6f" % (1.32856/U)
+    f.close()
 
-= 2. Calculate confined atom with DFT =
-  * To get '''wave functions''' for the atoms (in molecules) 
-  * Compression mimics the fact, that while atoms are bound to molecules or solids, their wave functions are more compressed and not as diffuse as for a free atom.
-  * Use quadratic external potential V_ext(r)=-Z/r + (r/!r0)**2 (Frauenheim type confinement)
-  * !r0 is the first parameter in the parametrization process; rule of thumb !r0=1.85*(covalent radius)
+    # save the radial parts of the wave functions
+    atom.write_unl("C.elm")
+
+
+# 2. Calculate confined atom with DFT 
+* To get **wave functions** for the atoms (in molecules) 
+* Compression mimics the fact, that while atoms are bound to molecules or solids, their wave functions are more compressed and not as diffuse as for a free atom.
+* Use quadratic external potential V_ext(r)=-Z/r + (r/!r0)**2 (Frauenheim type confinement)
+* r0 is the first parameter in the parametrization process; rule of thumb r0=1.85*(covalent radius)
   
 {{{
 #!python
