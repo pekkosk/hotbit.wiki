@@ -1,43 +1,41 @@
-= Philosophy behind Hotbit =
+# Philosophy behind Hotbit 
+
+Hotbit aims to provide
+* an open-source DFTB code
+* a companion for DFT,
+  - for easy & fast electronic structure analysis
+  - to access to dynamical properties
+  - to investigate systems of same size
+  - for testing, playing around 
+* a compact and accessible code for everyone to inspect and modify
+  - trying to avoid parallelization, which implies that the code is less suitable for large systems
+* an intuitive user interface
+  - ideal for learning and teaching realistic electronic structure simulations 
+
+# Citing hotbit 
+
+* If you use ''hotbit'' in your published work, please cite: [[BR]] P. Koskinen and V. Mäkinen [[BR]]''Density-functional tight-binding for beginners'' [[BR]] Computational Materials Science '''47''', 237 (2009) [http://users.jyu.fi/~pekkosk/resources/pdf/koskinen_CMS_09.pdf (pdf)]
+* Written 'Hotbit' or 'hotbit', not HOTBIT
 
 
- 1. to provide an ''open-source'' DFTB code
- 2. to provide a ''companion'' for DFT,   
-   * for easy & fast electronic structure analysis
-   * to access to dynamical properties
-   * to investigate systems of same size
-   * for testing, playing around
- 3. to keep the code compact, modifiable, accessible for everyone
-   * (try to ) avoid parallellization
-   * large systems size not main issue
- 4. to provide intuitive user interface
-   * ideal for ''learning and teaching'' realistic electronic structure simulations
+# Some Literature 
 
-= Citing hotbit = 
+* G. Seifert et.al ''Eine approximative Variante des LCAO-Xalpha-Verfahrens'', Z. Phys. Chemie '''267''', 529 (1989) 
+* Foulkes and Haydock, ''Tight-binding models and density-functional theory'', Phys. Rev. B, '''39''' 12520 (1989) 
+* D. Porezag ''et.al'' ''Construction of tight-binding-like potentials on the basis of density-functional theory: application to carbon'' Phys. Rev. B '''51''', 12947 (1995)
+* M. Elstner ''et.al'', ''Self-consistent-charge density-functional tight-binding method for simulations of complex materials properties'' Phys. Rev. B. '''58''', 7260 (1998)
+* T. A. Niehaus ''et.al'' ''Entwicklung approximativer Methoden in der zeitabhängigen Dichtefunktionaltheorie'', PhD thesis, Universität Paderborn (2001)
+* T. A. Niehaus ''et.al'' ''Tight-binding approach to time-dependent density-functional response theory'' Phys. Rev. B '''63''' (2001) 
+* T. N. Todorov, ''Time-dependent tight-binding'' J. Phys.: Condens. Matter '''13''', 10125 (2001) 
+* T. A. Niehaus ''et.al'', ''Importance of electronic self-consistency in the TDDFT base treatment of nonadiabatic molecular dynamics'' Eur. Phys. J. D, '''35''' 467 (2005)
 
- * If you use ''hotbit'' in your published work, please cite: [[BR]] P. Koskinen and V. Mäkinen [[BR]]''Density-functional tight-binding for beginners'' [[BR]] Computational Materials Science '''47''', 237 (2009) [http://users.jyu.fi/~pekkosk/resources/pdf/koskinen_CMS_09.pdf (pdf)]
- * Written 'Hotbit' or 'hotbit', not HOTBIT
+# Publications using hotbit 
 
-
-= Some Literature =
-
- * G. Seifert et.al ''Eine approximative Variante des LCAO-Xalpha-Verfahrens'', Z. Phys. Chemie '''267''', 529 (1989) 
- * Foulkes and Haydock, ''Tight-binding models and density-functional theory'', Phys. Rev. B, '''39''' 12520 (1989) 
- * D. Porezag ''et.al'' ''Construction of tight-binding-like potentials on the basis of density-functional theory: application to carbon'' Phys. Rev. B '''51''', 12947 (1995)
- * M. Elstner ''et.al'', ''Self-consistent-charge density-functional tight-binding method for simulations of complex materials properties'' Phys. Rev. B. '''58''', 7260 (1998)
- * T. A. Niehaus ''et.al'' ''Entwicklung approximativer Methoden in der zeitabhängigen Dichtefunktionaltheorie'', PhD thesis, Universität Paderborn (2001)
- * T. A. Niehaus ''et.al'' ''Tight-binding approach to time-dependent density-functional response theory'' Phys. Rev. B '''63''' (2001) 
- * T. N. Todorov, ''Time-dependent tight-binding'' J. Phys.: Condens. Matter '''13''', 10125 (2001) 
- * T. A. Niehaus ''et.al'', ''Importance of electronic self-consistency in the TDDFT base treatment of nonadiabatic molecular dynamics'' Eur. Phys. J. D, '''35''' 467 (2005)
-
-
-= Publications with hotbit =
-
- * S. Malola, H. Häkkinen, P. Koskinen ''Gold in graphene: in-plane adsorption and diffusion''  ''Appl. Phys. Lett.'' '''94''', 043106 (2009)
- * P. Koskinen, S. Malola, H. Häkkinen ''Self-passivating edge reconstructions of graphene'' ''Phys. Rev. Lett.'' '''101''', 115502 (2008) 
- * S. Malola, H. Häkkinen, P. Koskinen ''Raman spectra of single-walled carbon nanotubes with vacancies'' ''Phys. Rev. B'' '''77''', 155412 (2008) 
- * P. Koskinen and V. Mäkinen ''Density-functional Tight-binding for beginners'' ''Computational Materials Science'' '''47''', 237 (2009) 
- * S. Malola, H. Häkkinen, P. Koskinen ''Comparison of Raman spectra and vibrational density of states between graphene nanoribbons'' ''Eur. Phys. J. D'' '''52''', 71 (2009)
+* S. Malola, H. Häkkinen, P. Koskinen ''Gold in graphene: in-plane adsorption and diffusion''  ''Appl. Phys. Lett.'' '''94''', 043106 (2009)
+* P. Koskinen, S. Malola, H. Häkkinen ''Self-passivating edge reconstructions of graphene'' ''Phys. Rev. Lett.'' '''101''', 115502 (2008) 
+* S. Malola, H. Häkkinen, P. Koskinen ''Raman spectra of single-walled carbon nanotubes with vacancies'' ''Phys. Rev. B'' '''77''', 155412 (2008) 
+* P. Koskinen and V. Mäkinen ''Density-functional Tight-binding for beginners'' ''Computational Materials Science'' '''47''', 237 (2009) 
+* S. Malola, H. Häkkinen, P. Koskinen ''Comparison of Raman spectra and vibrational density of states between graphene nanoribbons'' ''Eur. Phys. J. D'' '''52''', 71 (2009)
  * P. Rakyta, A. Kormanyos, J. Cserti, P. Koskinen ''Exploring the graphene edges with coherent electron focusing'' ''Phys. Rev. B'' '''81''', 115411 (2010)
  * X. Lin, N. Nilius, M. Sterrer, P. Koskinen, H. Häkkinen, H.-J. Freund ''Characterizing the periphery atoms of Au islands on MgO thin films'' ''Phys. Rev. B'' 
  * S. Malola, H. Häkkinen, P. Koskinen ''Structural, chemical and dynamical trends in graphene grain boundaries'' ''Phys. Rev. B'' '''81''', 165447 (2010)
