@@ -20,11 +20,11 @@
 For svn checkout (different options):
 ```bash
 # initial checkout 
-~>svn checkout https://svn.cc.jyu.fi/srv/svn/hotbit/trunk hotbit
+~>git XX
 # checkout given revision
-~>svn checkout -r [revision] https://svn.cc.jyu.fi/srv/svn/hotbit/trunk hotbit
+~>git XX
 # checkout a given branch
-~>svn checkout https://svn.cc.jyu.fi/srv/svn/hotbit/branches/branch1 hotbit_branch1
+~>git XX
 ```
 
 
@@ -32,7 +32,7 @@ For svn checkout (different options):
 
 1. Download the code to some location (e.g. `~/hb`):
   ```bash
-  ~>svn checkout https://svn.cc.jyu.fi/srv/svn/hotbit/trunk hb
+  ~>git XX
   ```
 
 2. Run python's `setup.py` script. 
@@ -58,16 +58,16 @@ For svn checkout (different options):
  - hotbit module for python in `HOTBIT_DIR` folder
  - contains Fortran code that needs to be compiled (in `hotbit/fortran`)
  - hotbit comes together with `box` python module 
-    * {{{box}}} contains auxiliary python stuff, and hotbit needs it
-    * interpolation, plotting, file input/output, molecular dynamics stuff, timing
+   * `box` contains auxiliary python stuff, and hotbit needs it
+   * interpolation, plotting, file input/output, molecular dynamics stuff, timing
 
- * Files containing element data: '''{{{.elm}}}'''-files
-  * By default in {{{HOTBIT_PARAMETERS}}} folder
-  * Contains on-site energies, Hubbard U parameters,...
-  * Customized {{{.elm}}}-files can be anywhere (given explicitly to calculator)
+* Files containing element data: `.elm`-files
+ - By default in `HOTBIT_PARAMETERS` folder
+ - Contains on-site energies, Hubbard U parameters,...  
+ - Customized `.elm`-files can be anywhere (given explicitly to calculator)
 
- * Parametrization files: '''{{{.par}}}'''-files
-  * By default in {{{HOTBIT_PARAMETERS}}}
+ * Parametrization files: `.par`-files
+  * By default in `HOTBIT_PARAMETERS`
   * Contains all pair-wise data: Slater-Koster tables and short-range repulsions
-  * Customized {{{.par}}}-files can be anywhere (given explicitly to calculator)
+  * Customized `.par`-files can be anywhere (given explicitly to calculator)
 
