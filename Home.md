@@ -1,4 +1,4 @@
-# Hotbit ![logo](https://github.com/pekkosk/hotbit/blob/master/hotbit/doc/logo.png)
+# Hotbit
 
 Hotbit is a charge-self-consistent density-functional tight-binding code (SCC-DFTB), and a native calculator for pythons atomic simulation environment [ase](https://wiki.fysik.dtu.dk/ase/)
 
@@ -17,6 +17,11 @@ Hotbit is a charge-self-consistent density-functional tight-binding code (SCC-DF
    * [wiki:Parametrization Parameters and Parametrization] (how to make parametrizations)
  4. [wiki:Development Code development] (for code developers)
 
+
+![logo](https://github.com/pekkosk/hotbit/blob/master/hotbit/doc/hotbit_log_small.png)
+![logo](https://github.com/pekkosk/hotbit/blob/master/hotbit/doc/ASE_powered.gif)
+![logo](https://github.com/pekkosk/hotbit/blob/master/hotbit/doc/nsc.jpg)
+![logo](https://github.com/pekkosk/hotbit/blob/master/hotbit/doc/jyu.gif)
 
 ----
 
