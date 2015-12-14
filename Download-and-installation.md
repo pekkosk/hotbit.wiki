@@ -31,9 +31,9 @@ For svn checkout (different options):
 ## Installation 
 
 1. Download the code to some location (e.g. `~/hb`):
-```bash
-~>svn checkout https://svn.cc.jyu.fi/srv/svn/hotbit/trunk hb
-```
+  ```bash
+  ~>svn checkout https://svn.cc.jyu.fi/srv/svn/hotbit/trunk hb
+  ```
 
 2. Run python's `setup.py` script. 
   ```bash  
@@ -42,12 +42,12 @@ For svn checkout (different options):
   This will compile the C-extensions and copy data files (parametrizations) to `<my-directory>`.
 
 3. Setup environmental variables `HOTBIT_DIR` and `HOTBIT_PARAMETERS`, append `HOTBIT_DIR` to `PYTHONPATH` so that python can find `hotbit` and `box` modules, and append `HOTBIT_DIR/hotbit` to `PATH` to provide access Hotbit shell guide.
-```bash
-export HOTBIT_DIR="<my-directory>/lib64/python" #the name "lib64" can vary
-export PATH="<my-directory>:$PATH"
-export HOTBIT_PARAMETERS="<my-directory>/param"
-export PYTHONPATH="$PYTHONPATH:$HOTBIT_DIR"
-```
+  ```bash
+  export HOTBIT_DIR="<my-directory>/lib64/python" #the name "lib64" can vary
+  export PATH="<my-directory>:$PATH"
+  export HOTBIT_PARAMETERS="<my-directory>/param"
+  export PYTHONPATH="$PYTHONPATH:$HOTBIT_DIR"
+  ```
 
 4. Run tests 
   * Run script `test.py` in `$HOTBIT_DIR/hotbit/test`. This will take a minute or so, depending on the machine.
