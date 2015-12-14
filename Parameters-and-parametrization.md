@@ -1,6 +1,4 @@
-# Parameters 
- 
-* Hotbit does not, yet, contain many parametrizations
+* Hotbit as such does not contain that many parametrizations
 * Some DFTB parametrizations are available at [http://www.dftb.org]. These tables are compatible with Hotbit, but a seperate license agreement with the maintainers of these tables is required in order to use them.
 * Some first-trial -parametrizations exist (in folder `$HOTBIT_PARAMETERS\inofficial`)
   - **Do not** use these for publication-quality data
@@ -10,7 +8,7 @@
   - if you construct new parametrizations, please deliver them to hotbit and general use
    
 
-# Fitting process 
+## Fitting process 
 
 * Units:
   1. *Bohr and Hartree* in atom calculations (ASE interface not even needed)
@@ -76,7 +74,7 @@
     atom.write_unl("C.elm")
 ```
 
-# 2. Calculate confined atom with DFT 
+## 2. Calculate confined atom with DFT 
 * To get **wave functions** for the atoms (in molecules) 
 * Compression mimics the fact, that while atoms are bound to molecules or solids, their wave functions are more compressed and not as diffuse as for a free atom.
 * Use quadratic external potential V_ext(r)=-Z/r + (r/!r0)**2 (Frauenheim type confinement)
@@ -110,7 +108,7 @@
     atom2.plot_Rnl()
 ```
 
-# 3. Compile Slater-Koster tables
+## 3. Compile Slater-Koster tables
 * To get **Hamiltonian and overlap matrix elements** for elementary two-center integrals as a function of distance
 * Use wave functions from previous calculation.
 * Output is the {{{.par}}} file without short range repulsion.
@@ -134,7 +132,7 @@
     sk.plot()
 ```
 
-# 4. Fit the repulsive potential 
+## 4. Fit the repulsive potential 
 * To get the simple **short range repulsive potential** (=repulsion of ionic cores + all possible corrections)
 * Before repulsion fitting, the electronic structure (Slater-Koster tables, on-site energies, Hubbard-U, FWHM,...) should be *completely* fixed. (Otherwise, if electronic parameters change, you need to fit the repulsion all over again.)
 * Use bunch of DFT-optimized structures; in principle E_DFT - E_(band structure + coulomb) = E_(repulsion). Use this information to construct the **derivative of V_rep(R)** (Collect points to (R,V_rep'(R)), fit a smooth polynomial to this data, and integrate to get V_rep(R)).
@@ -189,7 +187,7 @@
     rep.plot()
 ```
 
-# About parametrization tuning 
+## About parametrization tuning 
 
 1. r0
   * 1.85*covalent radius
