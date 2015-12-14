@@ -26,9 +26,7 @@
 * LDA (Perder-Wang 92) calculation for atom without additional confinements
 * Used to make the `.elm` file.
 
-
-    #!python
-
+```python
     from hotbit.parametrization.atom import KSAllElectron
     from hotbit.parametrization.util import IP_EA
     from time import asctime
@@ -76,7 +74,7 @@
 
     # save the radial parts of the wave functions
     atom.write_unl("C.elm")
-
+```
 
 # 2. Calculate confined atom with DFT 
 * To get **wave functions** for the atoms (in molecules) 
