@@ -4,14 +4,14 @@ Hotbit is a charge-self-consistent density-functional tight-binding code (SCC-DF
 
 ## Contents
 
- 1. [About hotbit]()
- 2. [Download and installation]()
+ 1. [About hotbit](https://github.com/pekkosk/hotbit/wiki/About-hotbit)
+ 2. [Download and installation](https://github.com/pekkosk/hotbit/wiki/Download-and-installation)
  3. Manual:
-   * [Calculator]() (what Hotbit features)
-   * [Getting started]()
-   * [Charge self-consistency and Coulomb interaction]()
+   * [Calculator](https://github.com/pekkosk/hotbit/wiki/Calculator) (what Hotbit features)
+   * [Getting started](https://github.com/pekkosk/hotbit/wiki/Getting-started)
+   * [Charge self-consistency and Coulomb interaction](https://github.com/pekkosk/hotbit/wiki/Charge-self-consistency-and-Coulomb-interaction)
    * [Parameters and Parametrization]() (how to make parametrizations)
- 4. [Code development]() (for code developers)
+ 4. [Code development](https://github.com/pekkosk/hotbit/wiki/Code-development) (for code developers)
 
 <img src="https://github.com/pekkosk/hotbit/blob/master/hotbit/doc/hotbit_logo_small.png" height="70">   <img src="https://github.com/pekkosk/hotbit/blob/master/hotbit/doc/ASE-powered.gif" height="70">  <img src="https://github.com/pekkosk/hotbit/blob/master/hotbit/doc/nsc.jpg" height="70">   <img src="https://github.com/pekkosk/hotbit/blob/master/hotbit/doc/jyu.gif" height="70">
 
