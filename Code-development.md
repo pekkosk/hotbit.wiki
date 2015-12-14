@@ -1,16 +1,12 @@
+# Development 
 
+Structure of the underlying code: (OpenOffice.org file [hotbit.odg](https://github.com/pekkosk/hotbit/blob/master/hotbit/doc/hotbit.odg))
 
-= Development =
+[](https://github.com/pekkosk/hotbit/blob/master/hotbit/doc/hotbit.png)
 
-Structure of the underlying code: (!OpenOffice.org file [source:trunk/hotbit/doc/hotbit.odg hotbit.odg])
+Selected topics:(OpenOffice.org file [flowchart.odg](https://github.com/pekkosk/hotbit/blob/master/hotbit/doc/hotbit.odg))
 
-[[Image(source:/trunk/hotbit/doc/hotbit.png)]]
-
-
-Selected topics:(!OpenOffice.org file [source:trunk/hotbit/doc/flowchart.odg flowchart.odg])
-
-[[Image(source:/trunk/hotbit/doc/flowchart.png)]]
-
+[](https://github.com/pekkosk/hotbit/blob/master/hotbit/doc/hotbit.png)
 
 Code :
 [[Image(source:/trunk/hotbit/doc/code_lines.png,30%)]]
