@@ -1,4 +1,4 @@
-* Hotbit comes comes with examples included. They can be accessed by [*Hotbit shell guide*](https://github.com/pekkosk/hotbit/wiki/Download-and-installation):
+Hotbit comes comes with examples included. They can be accessed by [*Hotbit shell guide*](https://github.com/pekkosk/hotbit/wiki/Download-and-installation):
   ```python
   # list of examples that come along Hotbit
   hotbit -e
