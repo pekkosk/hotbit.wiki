@@ -2,6 +2,8 @@
 
 Hotbit is a charge-self-consistent density-functional tight-binding code (SCC-DFTB), and a native calculator for pythons atomic simulation environment [ase](https://wiki.fysik.dtu.dk/ase/)
 
+![logo](https://github.com/github/training-kit/blob/master/images/professortocat.png)
+
 ## Contents
 
 ** Under construction **
