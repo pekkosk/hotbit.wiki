@@ -19,7 +19,7 @@ The Coulomb interaction can be cut-off using an error function by specifying the
 calc = Hotbit(
     SCC       = True,
     gamma_cut = 5.0)
-``
+```
 This approach also works for periodic systems, but might lead to a poor representation of the overall Coulomb energy.
 
 Other Poisson solvers can be selected using the coulomb_solver keyword. Currently, three solvers exists: DirectCoulomb, EwaldSum and MultipoleExpansion. The DirectCoulomb solver is the default and hence does not need to be specified explicitly. EwaldSum does currently not support forces.
