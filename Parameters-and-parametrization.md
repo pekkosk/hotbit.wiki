@@ -17,7 +17,7 @@
   1. *Bohr and Hartree* in atom calculations (ASE interface not even needed)
   2. *Bohr and Hartree* in Slater-Koster table compilation (ASE interface not even needed)
   3. *eV and Ångström* in repulsion fitting (ASE interface is needed)
-* Couple of examples of fitting come with the code (try shell guide; 'hotbit -e').
+* Couple of examples of fitting come with the code (try shell guide; `hotbit -e`).
 * Schematic of the fitting process:
 
 [[Image(parametrization.png,50%)]]
