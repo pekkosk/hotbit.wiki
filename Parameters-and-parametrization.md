@@ -192,24 +192,24 @@
 # About parametrization tuning 
 
 1. r0
-* 1.85*covalent radius
-* Things to look at:
-  1. Bulk band structure
-  2. Energy curves (e.g. dimer) beyond cutoff
+  * 1.85*covalent radius
+  * Things to look at:
+    1. Bulk band structure
+    2. Energy curves (e.g. dimer) beyond cutoff
 2. Hubbard-U
-* U=(ionization energy)-(electron affinity)=IE-EA
-* Things to look at:
-  1. Charge transfer for heteronuclear systems
-  2. Ionization energies for clusters
-  3. Linear response (LR-TD-DFTB)
+  * U=(ionization energy)-(electron affinity)=IE-EA
+  * Things to look at:
+    1. Charge transfer for heteronuclear systems
+    2. Ionization energies for clusters
+    3. Linear response (LR-TD-DFTB)
 3. FWHM
-* U=1.32856/FWHM (from on-site interaction)
-* Things to look at: (as with hubbard-U)
+  * U=1.32856/FWHM (from on-site interaction)
+  * Things to look at: (as with hubbard-U)
 4. Repulsive fitting: 
-* Notes & things to look at:
-  1. Repulsion fitting affects *only geometry and energy*. Electronic structure should already be tuned.
-  2. smooting parameter s: larger s, smoother V_rep'(R) -curve
-  3. Repulsion cutoff r_cut: affects also absolute energies
-  4. If data points in V_rep'(R) are scattered, try improving electronic structure
+  * Notes & things to look at:
+    1. Repulsion fitting affects *only geometry and energy*. Electronic structure should already be tuned.
+    2. smooting parameter s: larger s, smoother V_rep'(R) -curve
+    3. Repulsion cutoff r_cut: affects also absolute energies
+    4. If data points in V_rep'(R) are scattered, try improving electronic structure
      
    
