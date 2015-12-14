@@ -6,7 +6,7 @@ Hotbit comes comes with examples included. They can be accessed by [*Hotbit shel
   hotbit -e CH_parametrization
   ```
 
-# The First Examples 
+## The First Examples 
 
 1. Ground-state calculation of Au dimer ([ground_state_calculation.py](https://github.com/pekkosk/hotbit/blob/master/hotbit/doc/examples/ground_state_calculation.py)):
   ```python
