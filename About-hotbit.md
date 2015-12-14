@@ -1,4 +1,4 @@
-# Philosophy behind Hotbit 
+## Philosophy behind Hotbit 
 
 Hotbit aims to provide
 * an open-source DFTB code
@@ -12,13 +12,13 @@ Hotbit aims to provide
 * an intuitive user interface
   - ideal for learning and teaching realistic electronic structure simulations 
 
-# Citing hotbit 
+## Citing hotbit 
 
 * If you use *hotbit* in your published work, please cite: [P. Koskinen and V. Mäkinen *Density-functional tight-binding for beginners* *Computational Materials Science* **47**, 237 (2009)](http://users.jyu.fi/~pekkosk/resources/pdf/koskinen_CMS_09.pdf)
 * Written 'Hotbit' or 'hotbit', not HOTBIT
 
 
-# Some Literature 
+## Some Literature 
 
 * G. Seifert et.al *Eine approximative Variante des LCAO-Xalpha-Verfahrens*, Z. Phys. Chemie **267**, 529 (1989) 
 * Foulkes and Haydock, *Tight-binding models and density-functional theory*, Phys. Rev. B, **39** 12520 (1989) 
@@ -29,7 +29,7 @@ Hotbit aims to provide
 * T. N. Todorov, *Time-dependent tight-binding* J. Phys.: Condens. Matter **13**, 10125 (2001) 
 * T. A. Niehaus *et.al*, *Importance of electronic self-consistency in the TDDFT base treatment of nonadiabatic molecular dynamics* Eur. Phys. J. D, **35** 467 (2005)
 
-# Publications using hotbit 
+## Publications using hotbit 
 
 * S. Malola, H. Häkkinen, P. Koskinen *Gold in graphene: in-plane adsorption and diffusion*  *Appl. Phys. Lett.* **94**, 043106 (2009)
 * P. Koskinen, S. Malola, H. Häkkinen *Self-passivating edge reconstructions of graphene* *Phys. Rev. Lett.* **101**, 115502 (2008) 
@@ -55,7 +55,7 @@ Hotbit aims to provide
 * T. Korhonen, P. Koskinen *Electromechanics of graphene spirals* *AIP Advances* **2**, 127125 (2015)
 * P. Koskinen, T. Korhonen *Plenty of motion at the bottom: Atomically thin liquid gold membrane* *Nanoscale* **7**, 10140 (2015)
 
-# History 
+## History 
 
 * The predecessor of the code is Fortran-based tight-binding code, originally initiated by Michael Moseler ([Fraunhofer IWM](http://www.iwm.fraunhofer.de), Freiburg). 
  * The present code was written in [Fraunhofer IWM](http://www.jyu.fi/science/muut_yksikot/nsc/en/) ([University of Jyväskylä](http://www.jyu.fi), Finland) by [Pekka Koskinen](http://users.jyu.fi/~pekkosk) and friends. 
