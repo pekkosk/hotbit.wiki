@@ -1,1 +1,1 @@
-[](http://pekkosk.github.io/hotbit)
+[http://pekkosk.github.io/hotbit](http://pekkosk.github.io/hotbit)
