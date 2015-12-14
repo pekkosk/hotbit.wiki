@@ -1,5 +1,3 @@
-# Charge self-consistency 
-
 Hotbit offers the possibility to do self-consistent charge (SCC) calculations [1]. SCC requires a method to solve the Poisson equation, i.e. to compute the electrostatic interaction. Different solvers can be selected for that purpose.
 
 SCC is triggered by using the SCC flag, i.e.
