@@ -2,11 +2,11 @@
 
 Structure of the underlying code: (OpenOffice.org file [hotbit.odg](https://github.com/pekkosk/hotbit/blob/master/hotbit/doc/hotbit.odg))
 
-[](https://github.com/pekkosk/hotbit/blob/master/hotbit/doc/hotbit.png)
+<img src="https://github.com/pekkosk/hotbit/blob/master/hotbit/doc/hotbit.png" height="300">
 
 Selected topics:(OpenOffice.org file [flowchart.odg](https://github.com/pekkosk/hotbit/blob/master/hotbit/doc/hotbit.odg))
 
-[](https://github.com/pekkosk/hotbit/blob/master/hotbit/doc/hotbit.png)
+<img src="https://github.com/pekkosk/hotbit/blob/master/hotbit/doc/hotbit.png" height="300">
 
 Code :
 [[Image(source:/trunk/hotbit/doc/code_lines.png,30%)]]
