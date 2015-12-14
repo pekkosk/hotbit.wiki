@@ -36,10 +36,10 @@ For svn checkout (different options):
 ```
 
 2. Run python's `setup.py` script. 
-```bash
-~/hb>python setup.py install --home=<my-directory>
-```
- This will compile the C-extensions and copy data files (parametrizations) to `<my-directory>`.
+  ```bash  
+  ~/hb>python setup.py install --home=<my-directory>
+  ```
+  This will compile the C-extensions and copy data files (parametrizations) to `<my-directory>`.
 
 3. Setup environmental variables `HOTBIT_DIR` and `HOTBIT_PARAMETERS`, append `HOTBIT_DIR` to `PYTHONPATH` so that python can find `hotbit` and `box` modules, and append `HOTBIT_DIR/hotbit` to `PATH` to provide access Hotbit shell guide.
 ```bash
