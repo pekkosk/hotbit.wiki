@@ -4,10 +4,6 @@ Hotbit is a charge-self-consistent density-functional tight-binding code (SCC-DF
 
 ## Contents
 
-** Under construction **
-
- [Link Text](URL_to_wiki).
-
  1. [About hotbit]()
  2. [Download and installation]()
  3. Manual:
