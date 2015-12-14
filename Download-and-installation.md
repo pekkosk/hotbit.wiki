@@ -1,5 +1,3 @@
-# Download and installation 
-
 ## System Requirements 
 
 * [BLAS](http://www.netlib.org/blas/) & [LAPACK](http://www.netlib.org/lapack/) libraries
