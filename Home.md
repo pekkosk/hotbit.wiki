@@ -17,7 +17,7 @@ Hotbit is a charge-self-consistent density-functional tight-binding code (SCC-DF
    * [wiki:Parametrization Parameters and Parametrization] (how to make parametrizations)
  4. [wiki:Development Code development] (for code developers)
 
-<img src="https://github.com/pekkosk/hotbit/blob/master/hotbit/doc/hotbit_logo_small.png" style="width:200;height:300">
+<img src="https://github.com/pekkosk/hotbit/blob/master/hotbit/doc/hotbit_logo_small.png" width="200" height="300">
 ![logo](https://github.com/pekkosk/hotbit/blob/master/hotbit/doc/ASE-powered.gif)
 ![logo](https://github.com/pekkosk/hotbit/blob/master/hotbit/doc/nsc.jpg)
 ![logo](https://github.com/pekkosk/hotbit/blob/master/hotbit/doc/jyu.gif)
