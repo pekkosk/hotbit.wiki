@@ -66,8 +66,8 @@ For svn checkout (different options):
  - Contains on-site energies, Hubbard U parameters,...  
  - Customized `.elm`-files can be anywhere (given explicitly to calculator)
 
- * Parametrization files: `.par`-files
-  * By default in `HOTBIT_PARAMETERS`
-  * Contains all pair-wise data: Slater-Koster tables and short-range repulsions
-  * Customized `.par`-files can be anywhere (given explicitly to calculator)
+* Parametrization files: `.par`-files
+ - By default in `HOTBIT_PARAMETERS`
+ - Contains all pair-wise data: Slater-Koster tables and short-range repulsions
+ - Customized `.par`-files can be anywhere (given explicitly to calculator)
 
