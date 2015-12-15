@@ -17,11 +17,7 @@
 For svn checkout (different options):
 ```bash
 # initial checkout 
-~>git XX
-# checkout given revision
-~>git XX
-# checkout a given branch
-~>git XX
+~>git clone https://github.com/pekkosk/hotbit.git
 ```
 
 
@@ -29,7 +25,7 @@ For svn checkout (different options):
 
 1. Download the code to some location (e.g. `~/hb`):
   ```bash
-  ~>git XX
+  ~>git clone https://github.com/pekkosk/hotbit.git
   ```
 
 2. Run python's `setup.py` script. 
