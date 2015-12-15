@@ -16,6 +16,16 @@ Hotbit aims to provide
 
 * If you use *hotbit* in your published work, please cite: [P. Koskinen and V. Mäkinen *Density-functional tight-binding for beginners* *Computational Materials Science* **47**, 237 (2009)](http://users.jyu.fi/~pekkosk/resources/pdf/koskinen_CMS_09.pdf)
 * Written 'Hotbit' or 'hotbit', not HOTBIT
+```
+    @article{koskinen_,
+      Author = {P. Koskinen, V. Mäkinen},
+      Journal = {Computational Material Science},
+      Title = {Density-functional tight-binding for beginners},
+      Volume = {47},
+      Pages = {237},
+      Year = {2009}
+    }
+```
 
 
 ## Some Literature 
