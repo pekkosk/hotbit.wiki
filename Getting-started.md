@@ -12,9 +12,9 @@ Hotbit comes comes with examples included. They can be accessed by [*Hotbit shel
   ```python
   # calculate Au dimer
   from ase import *
-  from hotbit import Calculator
+  from hotbit import Hotbit
 
-  calc=Calculator(SCC=True,width=0.05,txt='test.cal')
+  calc=Hotbit(SCC=True,width=0.05,txt='test.cal')
   Au2=Atoms('Au2',positions=[(0,0,0),(2.6,0,0)],cell=(10,10,10),pbc=False)
   Au2.center(vacuum=10)
   Au2.set_calculator(calc)
@@ -25,10 +25,10 @@ Hotbit comes comes with examples included. They can be accessed by [*Hotbit shel
   ```python
   # calculate CO dimer
   from ase import *
-  from hotbit import Calculator
+  from hotbit import Hotbit
 
   for SCC in [False,True]:
-      calc=Calculator(SCC=SCC,width=0.05,txt='test.cal')
+      calc=Hotbit(SCC=SCC,width=0.05,txt='test.cal')
       atoms=Atoms('Au2',positions=[(0,0,0),(1.13,0,0)],cell=(10,10,10),pbc=False)
       atoms.center(vacuum=10) #not necessary
       atoms.set_calculator(calc)
@@ -41,7 +41,7 @@ Hotbit comes comes with examples included. They can be accessed by [*Hotbit shel
   from hotbit import *
   from ase.data.molecules import molecule
 
-  calc=Calculator(SCC=True, txt='benzene.cal')
+  calc=Hotbit(SCC=True, txt='benzene.cal')
   atoms=molecule('C6H6')
   atoms.set_pbc(False)
   atoms.center(vacuum=3)
