@@ -1,5 +1,5 @@
 ## System Requirements 
-* Atomic Simulation Environment (ASE)
+* [Atomic Simulation Environment](https://wiki.fysik.dtu.dk/ase/) (ASE)
 * [BLAS](http://www.netlib.org/blas/) & [LAPACK](http://www.netlib.org/lapack/) libraries
   - basic linear algebra operations (matrix vector multiplication etc.)
   - solving (generalized) eigenvalue problem
