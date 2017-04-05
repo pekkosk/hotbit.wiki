@@ -1,5 +1,5 @@
 ## System Requirements 
-
+* Atomic Simulation Environment (ASE)
 * [BLAS](http://www.netlib.org/blas/) & [LAPACK](http://www.netlib.org/lapack/) libraries
   - basic linear algebra operations (matrix vector multiplication etc.)
   - solving (generalized) eigenvalue problem
